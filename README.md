@@ -48,12 +48,7 @@ Enter network ip address: 192.168.56.0/24
 
 ## Sample Output
 
-```text
-IP                 MAC                    Hostname
-----------------------------------------------------------------------
-192.168.56.101     08:00:27:aa:bb:cc      metasploitable
-192.168.56.102     08:00:27:dd:ee:ff      kali
-```
+![Network Scanner Output](screenshots/scan-result.png)
 
 ## Skills Demonstrated
 
