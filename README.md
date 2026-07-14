@@ -43,7 +43,7 @@ sudo python3 network_scanner.py
 Example:
 
 ```text
-Enter network ip address: 192.168.56.0/24
+Enter network ip address: 192.168.84.0/24
 ```
 
 ## Sample Output
@@ -64,7 +64,9 @@ Enter network ip address: 192.168.56.0/24
 ```text
 Network-scanner-arp/
 ├── network_scanner.py
-└── README.md
+├── README.md
+└── screenshots/
+    └── scan-result.png
 ```
 
 ## Disclaimer
