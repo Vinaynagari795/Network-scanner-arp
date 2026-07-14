@@ -15,7 +15,7 @@ A Python-based ARP network scanner that discovers active hosts on a local networ
 
 ## Technologies Used
 
-- Python 3
+- Python3
 - Scapy
 - Socket Programming
 - Threading
