@@ -15,7 +15,7 @@ A Python-based ARP network scanner that discovers active hosts on a local networ
 
 ## Technologies Used
 
-- Python3
+- Python 3
 - Scapy
 - Socket Programming
 - Threading
@@ -31,7 +31,7 @@ cd Network-scanner-arp
 ## Requirements
 
 ```bash
-pip install scapy
+pip3 install scapy
 ```
 
 ## Usage
